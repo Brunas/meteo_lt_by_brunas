@@ -15,7 +15,7 @@ Pull requests are the best way to propose changes to the codebase.
 
 1. Fork the repo and create your branch from `main`.
 2. If you've changed something, update the documentation.
-3. Make sure your code lints (using `scripts/lint`).
+3. Make sure your code lints and is formatted (`ruff check .` and `ruff format --check .`).
 4. Test you contribution.
 5. Issue that pull request!
 
@@ -44,7 +44,7 @@ People *love* thorough bug reports. I'm not even kidding.
 
 ## Use a Consistent Coding Style
 
-Use [black](https://github.com/ambv/black) to make sure the code follows the style.
+Use [Ruff](https://github.com/astral-sh/ruff) for linting and formatting (`ruff check --fix .` and `ruff format .`). Configuration lives in `pyproject.toml`.
 
 ## Test your code modification
 

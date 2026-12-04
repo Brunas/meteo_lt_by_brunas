@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 120
+target-version = "py314"
+src = ["custom_components"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

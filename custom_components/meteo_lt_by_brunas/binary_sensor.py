@@ -93,7 +93,7 @@ class MeteoLtAlertSensor(CoordinatorEntity, BinarySensorEntity):
         alerts = []
 
         if self.coordinator.data and hasattr(self.coordinator.data, "forecast_timestamps"):
-            for idx, forecast in enumerate(self.coordinator.data.forecast_timestamps):
+            for forecast in self.coordinator.data.forecast_timestamps:
                 valid_warnings = self._get_valid_warnings(forecast)
 
                 # Get Home Assistant language, default to 'en'
