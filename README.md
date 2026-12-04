@@ -7,9 +7,8 @@ Home Assistant integration for Meteo.Lt REST API
 [![GitHub Activity][commits-shield]][commits]
 [![License][license-shield]](LICENSE)
 ![Project Maintenance][maintenance-shield]
-[![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
-
-<a href="https://buymeacoffee.com/pdfdc52z8h" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="20%"></a>
+[![Ruff][ruff-shield]][ruff]
+[![Buy Me A Coffee][coffee-shield]][coffee]
 
 **IMPORTANT NOTE:** I had to rename integration since there will be/is official meteo.lt integration in Home Assistant core. Unfortunately, that means entities will be renamed too.
 
@@ -280,7 +279,7 @@ card:
 
 ***
 
-[commits-shield]: https://img.shields.io/github/commit-activity/y/Brunas/meteo_lt.svg?style=flat-square
+[commits-shield]: https://img.shields.io/github/commit-activity/y/Brunas/meteo_lt_by_brunas.svg?style=flat-square
 [commits]: https://github.com/Brunas/meteo_lt_by_brunas/commits/main
 [hacs]: https://github.com/hacs/integration
 [hacsbadge]: https://img.shields.io/badge/HACS-Default-orange.svg?style=flat-square
@@ -288,3 +287,7 @@ card:
 [maintenance-shield]: https://img.shields.io/badge/maintainer-Brunas%20%40Brunas-blue.svg?style=flat-square
 [releases-shield]: https://img.shields.io/github/release/Brunas/meteo_lt_by_brunas.svg?style=flat-square
 [releases]: https://github.com/Brunas/meteo_lt_by_brunas/releases
+[ruff-shield]: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json&style=flat-square
+[ruff]: https://github.com/astral-sh/ruff
+[coffee-shield]: https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black
+[coffee]: https://buymeacoffee.com/pdfdc52z8h
