@@ -1,5 +1,5 @@
 colorlog==6.12.0
 homeassistant~=2026.7.0
 pip>=26.3,<27
-meteo_lt-pkg>=0.7.3,<0.8
+meteo_lt-pkg>=0.7.4,<0.8
 ruff
