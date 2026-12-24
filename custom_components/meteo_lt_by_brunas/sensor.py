@@ -21,7 +21,7 @@ from homeassistant.const import (
 from homeassistant.core import callback
 from homeassistant.helpers.update_coordinator import CoordinatorEntity
 
-from .const import DOMAIN, LOGGER, MANUFACTURER
+from .const import DOMAIN, LOGGER
 
 
 async def async_setup_entry(hass, entry, async_add_entities):
@@ -57,7 +57,7 @@ async def async_setup_entry(hass, entry, async_add_entities):
             MeteoLtWaterTemperatureSensor(coordinator, nearest_hydro_station, entry),
         ]
     else:
-        LOGGER.warning("No %s hydro station found, water level and temperature sensors are not created", MANUFACTURER)
+        LOGGER.warning("No hydro station found, water level and temperature sensors are not created")
 
     async_add_entities(sensors)
 
