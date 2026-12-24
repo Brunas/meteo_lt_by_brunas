@@ -1,3 +1,12 @@
+## Release 0.5.12
+
+Date: `2026-12-24`
+
+### Bug Fixes
+
+- New hourly and daily forecasts are now pushed to subscribers, such as open forecast cards, after every update. Previously only the weather entity's state changed and subscribers kept the forecast they had received when they connected.
+- Sensors now load when the API returns no hydro stations. Only the water level and water temperature sensors are left out, with a warning in the log. Previously none of the sensors were created.
+
 ## Release 0.5.10
 
 Date: `2026-11-03`

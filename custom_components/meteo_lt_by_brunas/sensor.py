@@ -49,9 +49,15 @@ async def async_setup_entry(hass, entry, async_add_entities):
         MeteoLtPrecipitationSensor(coordinator, nearest_place, entry),
         MeteoLtConditionSensor(coordinator, nearest_place, entry),
         MeteoLtWarningsSensor(coordinator, nearest_place, entry),
-        MeteoLtWaterLevelSensor(coordinator, nearest_hydro_station, entry),
-        MeteoLtWaterTemperatureSensor(coordinator, nearest_hydro_station, entry),
     ]
+
+    if nearest_hydro_station:
+        sensors += [
+            MeteoLtWaterLevelSensor(coordinator, nearest_hydro_station, entry),
+            MeteoLtWaterTemperatureSensor(coordinator, nearest_hydro_station, entry),
+        ]
+    else:
+        LOGGER.warning("No hydro station found, water level and temperature sensors are not created")
 
     async_add_entities(sensors)
 
