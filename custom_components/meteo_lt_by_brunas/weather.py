@@ -225,7 +225,8 @@ class MeteoLtWeather(SingleCoordinatorWeatherEntity[MeteoLtCoordinator]):
     def _handle_coordinator_update(self) -> None:
         """Handle updated data from the coordinator."""
         LOGGER.debug("Handling Meteo.Lt weather coordinator update for entity %s", self.entity_id)
-        self.async_write_ha_state()
+        # The base class also pushes the new forecast to its subscribers, writing the state alone does not.
+        super()._handle_coordinator_update()
 
     async def async_update(self):
         """Refreshing coordinator"""
